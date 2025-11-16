@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopTrack - Cart Abandonment</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-wrapper">
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>ShopTrack</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="#"><span></span> Dashboard</a></li>
+                    <li><a href="#"><span></span> Customers</a></li>
+                    <li class="active"><a href="#"><span></span> Abandoned Carts</a></li>
+                    <li><a href="#"><span></span> Orders</a></li>
+                    <li><a href="#"><span></span> Settings</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <div class="main-content">
+            <!-- TOP NAVBAR -->
+            <header class="top-navbar">
+                <div class="search-bar">
+                    <input type="text" placeholder="Filter by customer or product...">
+                </div>
+                <div class="user-actions">
+                    <div class="icon-button"></div>
+                    <div class="profile-avatar">JB</div>
+                </div>
+            </header>
+
+            <main class="content-area">
+                <!-- PAGE HEADER -->
+                <div class="page-header">
+                    <h1>Cart Abandonment Overview</h1>
+                    <p>Track recovery efforts and customer behavior in real-time.</p>
+                </div>
+
+                <!-- INSIGHTS SUMMARY -->
+                <section class="insights-summary">
+                    <div class="summary-card blue">
+                        <h3>Total Abandoned Carts</h3>
+                        <p>240</p>
+                    </div>
+                    <div class="summary-card orange">
+                        <h3>Pending Follow-ups</h3>
+                        <p>42</p>
+                    </div>
+                    <div class="summary-card green">
+                        <h3>Recovered Carts</h3>
+                        <p>98</p>
+                    </div>
+                    <div class="summary-card blue-light">
+                        <h3>Emails Sent</h3>
+                        <p>150</p>
+                    </div>
+                </section>
+
+                <!-- FILTER AND ACTIONS -->
+                <div class="filter-bar">
+                    <div class="filters">
+                        <select>
+                            <option>Recovery Status: All</option>
+                            <option>Email Sent</option>
+                            <option>Not Sent</option>
+                            <option>Recovered</option>
+                        </select>
+                        <select>
+                            <option>Date Range: This Month</option>
+                            <option>Today</option>
+                            <option>This Week</option>
+                        </select>
+                    </div>
+                    <button class="send-all-btn">Send All Reminders</button>
+                </div>
+
+                <!-- ABANDONED CART LIST -->
+                <section class="abandoned-cart-list">
+                    <!-- Cart Card 1 -->
+                    <div class="cart-card">
+                        <div class="card-main-info">
+                            <a href="#customer-detail-panel" class="customer-details">
+                                <h4 class="customer-name">Jane Doe</h4>
+                                <span class="customer-email">jane.doe@example.com</span>
+                            </a>
+                            <div class="cart-products">
+                                <span>Wireless Headphones, Ergonomic Mouse</span>
+                            </div>
+                        </div>
+                        <div class="card-meta-info">
+                            <div class="cart-value">₦45,000</div>
+                            <div class="recovery-status status-sent">Email Sent</div>
+                            <div class="abandon-date">Oct 16, 2025</div>
+                            <a href="#" class="send-reminder-btn">Send Reminder</a>
+                        </div>
+                    </div>
+                    <!-- Cart Card 2 -->
+                    <div class="cart-card">
+                         <div class="card-main-info">
+                            <a href="#customer-detail-panel" class="customer-details">
+                                <h4 class="customer-name">John Smith</h4>
+                                <span class="customer-email">john.smith@mail.com</span>
+                            </a>
+                            <div class="cart-products">
+                                <span>Mechanical Keyboard</span>
+                            </div>
+                        </div>
+                        <div class="card-meta-info">
+                            <div class="cart-value">₦82,500</div>
+                            <div class="recovery-status status-not-sent">Not Sent</div>
+                            <div class="abandon-date">Oct 16, 2025</div>
+                            <a href="#" class="send-reminder-btn">Send Reminder</a>
+                        </div>
+                    </div>
+                    <!-- Cart Card 3 -->
+                    <div class="cart-card">
+                         <div class="card-main-info">
+                            <a href="#customer-detail-panel" class="customer-details">
+                                <h4 class="customer-name">Bisi Adebayo</h4>
+                                <span class="customer-email">bisi.a@work.net</span>
+                            </a>
+                            <div class="cart-products">
+                                <span>Laptop Stand, USB-C Hub, Desk Mat</span>
+                            </div>
+                        </div>
+                        <div class="card-meta-info">
+                            <div class="cart-value">₦28,000</div>
+                            <div class="recovery-status status-recovered">Recovered</div>
+                            <div class="abandon-date">Oct 15, 2025</div>
+                            <a href="#" class="send-reminder-btn recovered">Send Reminder</a>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <!-- CUSTOMER DETAIL SLIDE PANEL -->
+        <div class="slide-panel" id="customer-detail-panel">
+            <a href="#" class="close-panel">×</a>
+            <div class="panel-content">
+                <h3>Customer Details</h3>
+                <div class="customer-info">
+                    <p><strong>Name:</strong> Jane Doe</p>
+                    <p><strong>Email:</strong> jane.doe@example.com</p>
+                    <p><strong>Phone:</strong> +234 801 234 5678</p>
+                </div>
+                <h4>Cart Items</h4>
+                <div class="product-list">
+                    <div class="product-item">
+                        <div class="product-image"></div>
+                        <div class="product-details">
+                            <p>Wireless Headphones</p>
+                            <span>₦25,000</span>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image"></div>
+                        <div class="product-details">
+                            <p>Ergonomic Mouse</p>
+                            <span>₦20,000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel-footer">
+                    <h4>Total Cart Value: ₦45,000</h4>
+                </div>
+                <h4>Recovery History</h4>
+                <ul class="recovery-history">
+                    <li>
+                        <span>Oct 16, 2025 - 10:30 AM</span>
+                        <span class="status-sent">Email Sent</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <a href="#" class="slide-panel-overlay"></a>
+    </div>
+</body>
+</html>
